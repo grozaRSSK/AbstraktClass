@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="11. Закат.jpg" />
+    <None Remove="Picsart_25-11-12_20-28-09-318.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="11. Закат.jpg" />
+    <Resource Include="Picsart_25-11-12_20-28-09-318.jpg" />
+  </ItemGroup>
+
+</Project>
